@@ -37,6 +37,6 @@
     "@solidjs/web": "2.0.5",
     "@tauri-apps/api": "2.13.0",
     "@tauri-apps/cli": "2.13.0",
-    "solid-js": "2.0.4"
+    "solid-js": "2.0.5"
   }
 }
